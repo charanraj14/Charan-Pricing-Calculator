@@ -1,0 +1,17 @@
+CHARAN PRICING CALCULATOR - RAILWAY CHECKLIST
+
+[ ] Create a PRIVATE GitHub repository named charan-pricing-calculator.
+[ ] Upload the contents of this folder.
+[ ] Create a Railway service from that GitHub repository.
+[ ] Add a Railway Volume mounted at /data.
+[ ] Set APP_DATA_DIR=/data.
+[ ] Set ADMIN_USERNAME=charan.
+[ ] Set a strong, unique ADMIN_PASSWORD.
+[ ] Set SECRET_KEY to a generated random value.
+[ ] Set COOKIE_SECURE=true.
+[ ] Set ENVIRONMENT=production.
+[ ] Deploy and open the Railway domain.
+[ ] Sign in and test a known calculation and settings save.
+[ ] Confirm /data/pricing_config.json and /data/pricing_history.db are on the volume.
+
+Do not commit passwords, .env files, SQLite databases, or runtime data to GitHub.

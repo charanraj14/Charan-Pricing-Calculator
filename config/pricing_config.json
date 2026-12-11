@@ -1,0 +1,277 @@
+{
+  "materials": {
+    "CARD 210": {
+      "single_price": 10.0,
+      "fb_price": 16.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "CARD 300": {
+      "single_price": 10.0,
+      "fb_price": 16.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "CARD 350": {
+      "single_price": 16.0,
+      "fb_price": 22.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "CARD 400": {
+      "single_price": 30.0,
+      "fb_price": 40.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "CARD": {
+      "single_price": 10.0,
+      "fb_price": 16.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "CARDS",
+        "CARD.CDR",
+        "CARD.PDF",
+        "CARD.JPEG",
+        "CARD.JPG"
+      ]
+    },
+    "ART": {
+      "single_price": 8.0,
+      "fb_price": 14.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "ART 130": {
+      "single_price": 8.0,
+      "fb_price": 14.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "ART 170": {
+      "single_price": 8.0,
+      "fb_price": 15.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "FASCLE_STICKER": {
+      "single_price": 10.0,
+      "fb_price": 0.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "FASCLE",
+        "STICKER"
+      ]
+    },
+    "PVC": {
+      "single_price": 25.0,
+      "fb_price": 0.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "PVC_STICKER": {
+      "single_price": 25.0,
+      "fb_price": 0.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "PVC_CARD": {
+      "single_price": 7.0,
+      "fb_price": 0.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "BOND": {
+      "single_price": 7.0,
+      "fb_price": 14.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "METALLIC": {
+      "single_price": 25.0,
+      "fb_price": 30.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "METALLIC CARD",
+        "METALIC"
+      ]
+    },
+    "IVORY": {
+      "single_price": 25.0,
+      "fb_price": 30.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "SILVER": {
+      "single_price": 25.0,
+      "fb_price": 30.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "GOLD": {
+      "single_price": 25.0,
+      "fb_price": 30.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "MAPLITHO 80": {
+      "single_price": 7.0,
+      "fb_price": 14.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "MAPL",
+        "MAPLITHO",
+        "MAPLITHO 100"
+      ]
+    },
+    "MAPL120": {
+      "single_price": 8.0,
+      "fb_price": 15.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "TRANSPARENT": {
+      "single_price": 25.0,
+      "fb_price": 30.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "GATEWAY": {
+      "single_price": 25.0,
+      "fb_price": 0.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "GATAEWAY_",
+        "AGTEWAY.PDF",
+        "GATEWAY.CDR"
+      ]
+    },
+    "TRUMP": {
+      "single_price": 40.0,
+      "fb_price": 45.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "PAPER": {
+      "single_price": 10.0,
+      "fb_price": 0.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "LONG_PRINT": {
+      "single_price": 50.0,
+      "fb_price": 60.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    },
+    "TEXTURE": {
+      "single_price": 25.0,
+      "fb_price": 30.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "TEXT"
+      ]
+    },
+    "VARUN": {
+      "single_price": 8.0,
+      "fb_price": 14.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "ABC",
+        "BCD",
+        "DEF"
+      ]
+    },
+    "THIC STIC": {
+      "single_price": 12.0,
+      "fb_price": 12.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "THIC STICKER",
+        "THIC"
+      ]
+    },
+    "PVC CARD": {
+      "single_price": 7.0,
+      "fb_price": 7.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "PVC CARDS"
+      ]
+    },
+    "PVC STICK": {
+      "single_price": 25.0,
+      "fb_price": 0.0,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": []
+    }
+  },
+  "operations": {
+    "BOX": {
+      "below_threshold_price": 7.0,
+      "normal_price": 7.0,
+      "threshold_quantity": 1.0,
+      "count_enabled": true,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "BOX.PDF",
+        "BOX.CDR"
+      ]
+    },
+    "CUT": {
+      "below_threshold_price": 50.0,
+      "normal_price": 50.0,
+      "threshold_quantity": 1.0,
+      "count_enabled": true,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "CUT.PDF",
+        "CUT.CDR"
+      ]
+    },
+    "SHAPE CUT": {
+      "below_threshold_price": 20.0,
+      "normal_price": 20.0,
+      "threshold_quantity": 1.0,
+      "count_enabled": true,
+      "enabled": true,
+      "quantity_lookback_tokens": null,
+      "aliases": [
+        "SHAPE CUTTING",
+        "SHAPE-CUT",
+        "SHAPE_CUT"
+      ]
+    }
+  }
+}
